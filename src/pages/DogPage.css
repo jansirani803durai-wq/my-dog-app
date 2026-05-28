@@ -1,0 +1,543 @@
+.dogPage{
+  background:#faf2ec;
+  padding:55px 70px 120px;
+}
+
+.dogHero{
+  height:520px;
+  border-radius:52px;
+  overflow:hidden;
+  position:relative;
+}
+
+.dogHero img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.dogOverlay{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(0,0,0,.58),rgba(0,0,0,.15));
+}
+
+.dogHeroText{
+  position:absolute;
+  top:85px;
+  left:90px;
+  color:white;
+  width:540px;
+}
+
+.dogHeroText h1{
+  font-size:76px;
+  line-height:1;
+  margin:0 0 28px;
+  font-weight:900;
+}
+
+.dogHeroText p{
+  font-size:23px;
+  line-height:1.45;
+}
+
+.dogHeroText button{
+  margin-top:25px;
+  width:250px;
+  height:64px;
+  border-radius:40px;
+  border:0;
+  background:#f45b61;
+  color:white;
+  font-size:19px;
+  font-weight:800;
+}
+
+.dogNeedTop{
+  margin-top:85px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.dogNeedTop h2{
+  font-size:36px;
+  margin:0;
+}
+
+.dogNeedTop b{
+  color:#08796d;
+  letter-spacing:3px;
+}
+
+.needGrid{
+  margin-top:45px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:26px;
+}
+
+.needGrid div{
+  height:205px;
+  background:white;
+  border-radius:45px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:20px;
+}
+
+.needGrid span{
+  width:86px;
+  height:86px;
+  border-radius:50%;
+  background:#ffdadd;
+  color:#9b1e2a;
+  display:grid;
+  place-items:center;
+}
+
+.needGrid .mint{
+  background:#dcfbf5;
+  color:#08796d;
+}
+
+.needGrid .cream{
+  background:#fff9dc;
+  color:#756d00;
+}
+
+.needGrid h3{
+  font-size:22px;
+  margin:0;
+}
+
+.range{
+  width:270px;
+  height:8px;
+  background:linear-gradient(90deg,#b92f3b 70%,#e8dfd9 70%);
+  border-radius:20px;
+}
+
+.dogShop{
+display:flex !important;
+gap:45px !important;
+align-items:flex-start !important;
+margin-top:80px !important;
+padding:0 70px !important;
+}
+
+.dogShop aside{
+width:260px !important;
+flex-shrink:0 !important;
+}
+
+.dogShop aside h3{
+font-size:22px !important;
+font-weight:700 !important;
+margin:30px 0 20px !important;
+}
+
+.dogShop aside p{
+display:flex !important;
+justify-content:space-between !important;
+margin-top:10px !important;
+font-size:18px !important;
+}
+
+.dogProducts{
+display:grid !important;
+grid-template-columns:repeat(3,1fr) !important;
+gap:35px !important;
+flex:1 !important;
+}
+
+.dogProduct{
+background:#fff !important;
+border-radius:38px !important;
+overflow:hidden !important;
+position:relative !important;
+min-height:620px !important;
+box-shadow:none !important;
+}
+
+.dogProduct img{
+width:100% !important;
+height:330px !important;
+object-fit:cover !important;
+display:block !important;
+}
+
+.productInfo{
+padding:28px !important;
+}
+
+.productInfo h3{
+font-size:22px !important;
+line-height:1.3 !important;
+margin:15px 0 !important;
+min-height:60px !important;
+}
+
+.productInfo h4{
+font-size:16px !important;
+font-weight:400 !important;
+line-height:1.6 !important;
+color:#666 !important;
+min-height:70px !important;
+}
+
+.productInfo div{
+display:flex !important;
+justify-content:space-between !important;
+align-items:center !important;
+margin-top:25px !important;
+}
+
+.productInfo strong{
+font-size:24px !important;
+font-weight:700 !important;
+}
+
+.heart{
+position:absolute !important;
+top:18px !important;
+right:18px !important;
+width:55px !important;
+height:55px !important;
+border-radius:50% !important;
+background:#fff !important;
+border:none !important;
+}
+
+.stars{
+  color:#c8a72a;
+  font-size:28px;
+}
+
+.stars small{
+  color:#333;
+  font-size:16px;
+}
+
+.dogProducts{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:38px;
+}
+
+.dogProduct{
+  background:white;
+  border-radius:48px;
+  overflow:hidden;
+  position:relative;
+}
+
+.heart{
+  position:absolute;
+  right:22px;
+  top:20px;
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  border:0;
+  background:white;
+  color:#b92f3b;
+  display:grid;
+  place-items:center;
+}
+
+.dogProduct > img{
+  width:100%;
+  height:335px;
+  object-fit:cover;
+}
+
+.productInfo{
+  padding:30px;
+}
+
+.productInfo p{
+  display:flex;
+  justify-content:space-between;
+}
+
+.productInfo p b{
+  color:#08796d;
+  font-size:12px;
+  letter-spacing:1.5px;
+}
+
+.productInfo p span{
+  display:flex;
+  align-items:center;
+  gap:5px;
+}
+
+.productInfo h3{
+  font-size:22px;
+  line-height:1.25;
+}
+
+.productInfo h4{
+  font-size:16px;
+  line-height:1.5;
+  color:#665552;
+  font-weight:400;
+}
+
+.productInfo div{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.productInfo strong{
+  font-size:30px;
+}
+
+.productInfo div button{
+  width:54px;
+  height:54px;
+  border-radius:50%;
+  border:0;
+  background:#c03944;
+  color:white;
+}
+
+.joinPack{
+  margin:80px auto 0;
+  max-width:980px;
+  min-height:135px;
+  border-radius:52px;
+  background:#f6eee8;
+  display:flex;
+  align-items:center;
+  gap:25px;
+  padding:0 35px;
+}
+
+.joinPack svg{
+  color:#c03944;
+}
+
+.joinPack h3{
+  margin:0;
+  font-size:24px;
+}
+
+.joinPack p{
+  margin:5px 0 0;
+  color:#665552;
+}
+
+.joinPack button{
+  margin-left:auto;
+  width:180px;
+  height:54px;
+  border-radius:40px;
+  border:0;
+  background:#211d1d;
+  color:white;
+  font-weight:800;
+}
+
+@media(max-width:900px){
+  .dogPage{padding:30px 20px}
+  .dogHeroText{left:35px;width:80%}
+  .dogHeroText h1{font-size:46px}
+  .needGrid,.dogProducts{grid-template-columns:1fr}
+  .dogShop{grid-template-columns:1fr}
+  .dogNeedTop{display:block}
+}
+.dogHeroText,
+.dogHeroText h1,
+.dogHeroText p{
+  color:white !important;
+  text-align:left !important;
+}
+
+.dogHero img{
+  object-position:center !important;
+}
+
+.dogOverlay{
+  background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,.15)) !important;
+}
+.dogHero{
+height:560px !important;
+overflow:hidden !important;
+border-radius:40px !important;
+position:relative !important;
+margin-top:0 !important;
+padding-top:0 !important;
+}
+
+.dogHero img{
+width:100% !important;
+height:100% !important;
+object-fit:cover !important;
+object-position:center center !important;
+display:block !important;
+background:none !important;
+}
+
+.dogPage{
+padding-top:0 !important;
+margin-top:0 !important;
+}
+
+.dogShop{
+  display:grid !important;
+  grid-template-columns:260px 1fr !important;
+  gap:45px !important;
+  padding:0 70px !important;
+  align-items:flex-start !important;
+}
+
+.dogShop aside{
+  text-align:left !important;
+  width:260px !important;
+}
+
+.dogShop aside h3{
+  text-align:left !important;
+  margin:0 0 18px !important;
+}
+
+.dogShop aside label{
+  text-align:left !important;
+  display:flex !important;
+  align-items:center !important;
+  gap:12px !important;
+}
+
+.dogProducts{
+  display:grid !important;
+  grid-template-columns:repeat(3, 1fr) !important;
+  gap:35px !important;
+}
+
+.dogProduct{
+  height:620px !important;
+  text-align:left !important;
+}
+
+.productInfo{
+  padding:28px !important;
+  text-align:left !important;
+}
+
+.productInfo p,
+.productInfo h3,
+.productInfo h4{
+  text-align:left !important;
+}
+
+.productInfo h3{
+  font-size:22px !important;
+  line-height:1.3 !important;
+  min-height:58px !important;
+}
+
+.productInfo h4{
+  font-size:16px !important;
+  line-height:1.55 !important;
+  min-height:78px !important;
+}
+
+.productInfo div{
+  display:flex !important;
+  justify-content:space-between !important;
+  align-items:center !important;
+}
+
+.productInfo strong{
+  font-size:28px !important;
+}
+
+.dogProduct{
+background:#fff !important;
+border-radius:38px !important;
+overflow:hidden !important;
+position:relative !important;
+min-height:650px !important;
+height:auto !important;
+display:flex !important;
+flex-direction:column !important;
+}
+
+.productInfo{
+padding:28px !important;
+display:flex !important;
+flex-direction:column !important;
+flex:1 !important;
+}
+
+.productInfo h3{
+font-size:22px !important;
+line-height:1.4 !important;
+min-height:70px !important;
+}
+
+.productInfo h4{
+font-size:16px !important;
+line-height:1.6 !important;
+min-height:90px !important;
+}
+
+.productInfo div{
+margin-top:auto !important;
+display:flex !important;
+justify-content:space-between !important;
+align-items:center !important;
+}
+.priceSlider{
+width:100% !important;
+height:6px !important;
+border-radius:20px !important;
+appearance:none !important;
+outline:none !important;
+cursor:pointer !important;
+margin:18px 0 !important;
+
+background:linear-gradient(
+to right,
+#c53a47 0%,
+#c53a47 60%,
+#e6e1dc 60%,
+#e6e1dc 100%
+) !important;
+}
+
+
+/* Chrome */
+
+.priceSlider::-webkit-slider-thumb{
+appearance:none !important;
+width:24px !important;
+height:24px !important;
+border-radius:50% !important;
+background:#fff !important;
+border:4px solid #c53a47 !important;
+cursor:pointer !important;
+box-shadow:0 2px 8px rgba(0,0,0,.2) !important;
+}
+
+
+/* Firefox */
+
+.priceSlider::-moz-range-thumb{
+width:24px !important;
+height:24px !important;
+border-radius:50% !important;
+background:#fff !important;
+border:4px solid #c53a47 !important;
+cursor:pointer !important;
+}
+
+.priceSlider{
+  accent-color:#bd3440;
+}

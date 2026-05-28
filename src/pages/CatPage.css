@@ -1,0 +1,133 @@
+.catPage{background:#faf2ec;padding:28px 70px 70px}
+.catHero{height:560px;border-radius:48px;overflow:hidden;position:relative}
+.catHero img{width:100%;height:100%;object-fit:cover}
+.catHero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(135,45,35,.55),rgba(255,255,255,.05))}
+.catHeroText{position:absolute;top:85px;left:60px;color:white;z-index:2;width:720px}
+.catHeroText span{background:#ffe766;color:#111;padding:8px 22px;border-radius:30px;font-weight:800;letter-spacing:2px}
+.catHeroText h1{font-size:68px;line-height:1.25;margin:35px 0 25px;font-weight:900}
+.catHeroText p{font-size:23px;line-height:1.45;width:700px}
+.catHeroText button{margin-top:25px;background:#ed5960;color:white;border:0;border-radius:35px;padding:18px 42px;font-weight:800;font-size:18px}
+
+.catNeeds{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:75px 0}
+.catNeeds div{height:180px;background:#f5eee8;border-radius:38px;display:grid;place-items:center}
+.catNeeds span{width:85px;height:85px;border-radius:50%;background:white;display:grid;place-items:center;color:#00796d}
+.catNeeds h3{margin:0;font-size:18px}
+
+.catShop{display:grid;grid-template-columns:260px 1fr;gap:48px}
+.catShop aside h2{font-size:26px}.catShop h4{letter-spacing:2px;color:#5c4744;margin-top:28px}
+.catRange{height:18px;background:white;width:270px}.catShop aside p{display:flex;justify-content:space-between;width:270px}
+.catShop label{display:block;margin:18px 0;font-size:18px;color:#6b5550}
+.catStars{font-size:28px;color:#887a00}.catStars small{font-size:14px;color:#6b5550}
+
+.catTitleRow{display:flex;justify-content:space-between;align-items:center;margin-bottom:35px}
+.catTitleRow h2{font-size:36px;margin:0}.catTitleRow button{border:0;border-radius:28px;background:#f4eee8;padding:13px 24px;font-weight:800;color:#6b5550}
+
+.catProducts{display:grid;grid-template-columns:repeat(3,1fr);gap:42px 38px}
+.catCard{background:white;border-radius:38px;padding:18px;position:relative}
+.catImgBox{height:280px;border-radius:28px;overflow:hidden;position:relative}
+.catImgBox img{width:100%;height:100%;object-fit:cover}
+.catImgBox span{position:absolute;top:15px;left:15px;background:#ff5f69;padding:8px 18px;border-radius:20px;font-weight:800;z-index:2}
+.catCard h3{font-size:22px;margin:20px 0 8px}
+.catCard p{font-style:italic;color:#6b5550;margin:0}
+.catCard div:last-child{display:flex;justify-content:space-between;align-items:center;margin-top:22px}
+.catCard strong{font-size:24px;color:#b92f3b}
+.catCard button{width:48px;height:48px;border-radius:50%;border:0;background:#00796d;color:white}
+
+.loadMore{display:block;margin:55px auto 0;border:0;border-radius:34px;padding:20px 55px;background:#e9e0d9;font-weight:900;font-size:17px}
+
+.catFooter{margin-top:140px;background:#f6eee8;border-radius:45px;padding:70px 55px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px}
+.catFooter h2,.catFooter h3,.catFooter b{color:#b92f3b}
+.catFooter p{color:#6b5550;line-height:1.7}
+
+@media(max-width:900px){
+.catPage{padding:20px}
+.catHeroText{left:25px;width:85%}
+.catHeroText h1{font-size:42px}
+.catHeroText p{width:auto;font-size:18px}
+.catNeeds,.catProducts,.catShop,.catFooter{grid-template-columns:1fr}
+}
+.catHero{
+  height:600px !important;
+  overflow:hidden !important;
+}
+
+.catHeroText{
+  top:70px !important;
+  left:60px !important;
+  width:650px !important;
+  text-align:left !important;
+}
+
+.catHeroText h1{
+  font-size:58px !important;
+  line-height:1.2 !important;
+  margin:30px 0 22px !important;
+  color:white !important;
+  text-align:left !important;
+}
+
+.catHeroText p{
+  width:620px !important;
+  font-size:22px !important;
+  line-height:1.4 !important;
+  color:white !important;
+  text-align:left !important;
+}
+
+.catHeroText button{
+  margin-top:22px !important;
+  display:block !important;
+}
+
+.catSlider{
+  width:100%;
+  height:6px;
+  appearance:none;
+  border-radius:20px;
+  background:#e5ddd6;
+  cursor:pointer;
+  margin:15px 0;
+  accent-color:#b92f3b;
+}
+
+
+ /* remove heart badge */
+.catFav{
+ display:none !important;
+}
+
+
+.catToast{
+  position:fixed;
+  top:100px;
+  right:30px;
+  background:#00796d;
+  color:white;
+  padding:14px 24px;
+  border-radius:30px;
+  font-weight:800;
+  z-index:9999;
+}
+
+.catSlider::-webkit-slider-thumb{
+appearance:none !important;
+width:24px !important;
+height:24px !important;
+border-radius:50% !important;
+background:#fff !important;
+border:4px solid #c53a47 !important;
+cursor:pointer !important;
+box-shadow:0 2px 8px rgba(0,0,0,.2) !important;
+}
+
+
+/* Firefox */
+
+.catSlider::-moz-range-thumb{
+width:24px !important;
+height:24px !important;
+border-radius:50% !important;
+background:#fff !important;
+border:4px solid #c53a47 !important;
+cursor:pointer !important;
+}

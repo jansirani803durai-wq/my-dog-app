@@ -1,0 +1,666 @@
+/* =========================
+   VET PAGE FULL CSS
+========================= */
+
+.vetPage{
+  background:#fbf3ed;
+  padding:0 70px 70px;
+  color:#211b19;
+  overflow:hidden;
+}
+
+/* ================= HERO ================= */
+
+.vetHero{
+  padding:70px 0 75px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.vetHero b{
+  display:block;
+  width:100%;
+  text-align:left;
+  color:#00796d;
+  letter-spacing:2px;
+  font-size:14px;
+  font-weight:900;
+  margin-bottom:18px;
+}
+
+.vetHero h1{
+  width:100%;
+  text-align:left;
+  font-size:72px;
+  line-height:1.08;
+  margin:0 0 24px;
+  font-weight:900;
+  color:#161616;
+  letter-spacing:-2px;
+}
+
+.vetHero h1 span{
+  color:#00796d;
+}
+
+.vetHero p{
+  width:100%;
+  max-width:780px;
+  text-align:left;
+  font-size:22px;
+  line-height:1.6;
+  color:#5a4c48;
+  margin:0;
+}
+
+/* ================= BOOKING ================= */
+
+.vetBooking{
+  display:grid;
+  grid-template-columns:420px 1fr;
+  gap:35px;
+  margin-bottom:90px;
+}
+
+.chooseCard,
+.sessionCard{
+  background:#fff;
+  border-radius:42px;
+  padding:42px;
+}
+
+.chooseCard{
+  border-left:9px solid #00796d;
+}
+
+.chooseCard h2,
+.sessionCard h2{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  font-size:28px;
+  margin-bottom:34px;
+  font-weight:900;
+}
+
+.chooseCard h2 span,
+.sessionCard h2 span{
+  background:#00796d;
+  color:#fff;
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-size:18px;
+}
+
+.chooseCard button{
+  width:100%;
+  border:0;
+  border-radius:34px;
+  padding:25px;
+  display:flex;
+  align-items:center;
+  gap:22px;
+  margin-bottom:18px;
+  background:#f0e8df;
+  text-align:left;
+  transition:.3s;
+  cursor:pointer;
+}
+
+.chooseCard button.active{
+  background:#00796d;
+}
+
+.chooseCard svg{
+  width:34px;
+  height:34px;
+}
+
+.chooseCard h3{
+  font-size:22px;
+  margin:0;
+  font-weight:900;
+}
+
+.chooseCard p{
+  margin:4px 0 0;
+  letter-spacing:2px;
+  color:#5a4c48;
+}
+
+.chooseCard button.active h3,
+.chooseCard button.active p,
+.chooseCard button.active svg{
+  color:#fff !important;
+}
+
+/* ================= PET CARD ================= */
+
+.petCard{
+  background:#00796d;
+  color:#fff;
+  border-radius:42px;
+  padding:36px;
+  margin-top:28px;
+  position:relative;
+  height:270px;
+  overflow:hidden;
+}
+
+.petCard h2{
+  font-size:30px;
+  color:#ffffff;
+  margin-bottom:15px;
+}
+
+.petCard p{
+  font-size:18px;
+  line-height:1.6;
+  width:68%;
+  color:#ffffff !important;
+  opacity:1;
+}
+
+.petCard img{
+  position:absolute;
+  right:-10px;
+  bottom:-18px;
+  width:160px;
+  height:160px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+/* ================= SESSION ================= */
+
+.sessionCard{
+  background:#f4ece5;
+}
+
+.sessionGrid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+}
+
+.sessionGrid h4{
+  letter-spacing:2px;
+  color:#5d4f4b;
+  margin-bottom:20px;
+  font-size:15px;
+}
+
+.issueGrid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+
+.issueGrid button{
+  border:0;
+  background:#fff;
+  border-radius:28px;
+  padding:25px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  font-size:17px;
+  font-weight:800;
+  text-align:left;
+  cursor:pointer;
+}
+
+.issueGrid button.active{
+  background:#00796d;
+  color:#fff;
+}
+
+.timeList{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+.timeList button{
+  border:0;
+  background:#fff;
+  border-radius:28px;
+  padding:20px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  font-size:19px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.timeList button.active{
+  border:3px solid #00796d;
+}
+
+.timeList b{
+  margin-left:auto;
+  background:#64e0d2;
+  padding:8px 14px;
+  border-radius:20px;
+  font-size:12px;
+}
+
+/* ================= PRICE BAR ================= */
+
+.priceBar{
+  margin-top:35px;
+  background:#e5ddd5;
+  border-radius:42px;
+  padding:36px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.priceBar h2{
+  font-size:32px;
+  margin:0;
+}
+
+.priceBar p{
+  color:#5d4f4b;
+  margin:5px 0 0;
+}
+
+.priceBar button{
+  border:0;
+  background:#f2575f;
+  color:#fff;
+  padding:24px 55px;
+  border-radius:40px;
+  font-size:20px;
+  font-weight:900;
+  display:flex;
+  align-items:center;
+  gap:14px;
+  cursor:pointer;
+}
+
+/* ================= WELLNESS ================= */
+
+.wellnessPlan{
+  background:linear-gradient(90deg,#fff 0%,#fff 55%,#d8fff8 100%);
+  border-radius:46px;
+  padding:70px 45px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+  margin-bottom:90px;
+}
+
+.planText h4{
+  color:#00796d;
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+
+.planText h2{
+  font-size:44px;
+  line-height:1.2;
+  margin-bottom:25px;
+}
+
+.planText li{
+  margin:22px 0;
+  color:#5d4f4b;
+  font-size:20px;
+  line-height:1.5;
+}
+
+.planText li::marker{
+  color:#00796d;
+}
+
+.planText button{
+  border:0;
+  background:transparent;
+  color:#bd3440;
+  font-size:20px;
+  font-weight:900;
+  display:flex;
+  gap:10px;
+  cursor:pointer;
+}
+
+/* ================= SUGGEST ================= */
+
+.suggestBox{
+  background:#f4ece5;
+  border-radius:36px;
+  padding:35px;
+}
+
+.suggestBox h4{
+  letter-spacing:2px;
+  color:#5d4f4b;
+}
+
+.suggestGrid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.suggestGrid div{
+  background:#fff;
+  border-radius:28px;
+  padding:18px;
+}
+
+.suggestGrid img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+.suggestGrid h3{
+  margin:18px 0 5px;
+}
+
+.suggestGrid b{
+  color:#00796d;
+}
+
+/* ================= EXPERTS ================= */
+
+.experts{
+  padding:120px 0;
+}
+
+.expertTop{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  margin-bottom:48px;
+}
+
+.expertTop h2{
+  font-size:42px;
+  line-height:1.05;
+  font-weight:900;
+  color:#171717;
+  margin:0 0 14px;
+  letter-spacing:-1px;
+}
+
+.expertTop p{
+  font-size:22px;
+  color:#625953;
+  font-weight:500;
+  margin:0;
+}
+
+.expertTop button{
+  border:none;
+  background:#dfeae4;
+  color:#006e63;
+  height:78px;
+  padding:0 42px;
+  border-radius:999px;
+  font-size:20px;
+  font-weight:900;
+  cursor:pointer;
+}
+
+.expertGrid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:34px;
+}
+
+.expertCard{
+  background:#f5eee8;
+  border-radius:42px;
+  padding:42px 34px;
+  min-height:315px;
+}
+
+.avatar{
+  position:relative;
+  width:110px;
+  height:110px;
+  margin-bottom:34px;
+  border-radius:50%;
+  overflow:hidden;
+}
+
+.avatar img{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+  object-position:center top;
+
+  border-radius:50% !important;
+
+  display:block;
+
+  aspect-ratio:1/1;
+}
+
+/* ONLINE DOT */
+.avatar span{
+  position:absolute;
+  right:6px;
+  bottom:14px;
+
+  width:22px;
+  height:22px;
+
+  background:#39d67b;
+  border:4px solid #f5eee8;
+  border-radius:50%;
+
+  z-index:10;
+}
+.expertCard h3{
+  font-size:24px;
+  line-height:1.2;
+  color:#161616;
+  font-weight:900;
+  margin:0 0 10px;
+}
+
+.expertCard h4{
+  font-size:15px;
+  letter-spacing:3px;
+  color:#564f4a;
+  font-weight:900;
+  margin:0 0 20px;
+}
+
+.expertCard p{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  color:#9f8600;
+  font-size:18px;
+  font-weight:700;
+  margin:0;
+}
+
+.teamCard{
+  background:#00796b;
+  border-radius:42px;
+  padding:42px 34px;
+  min-height:315px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.teamCard h2{
+  color:#fff;
+  font-size:38px;
+  margin:0 0 12px;
+}
+
+.teamCard h3{
+  color:#fff;
+  font-size:24px;
+  font-weight:900;
+  margin:0 0 16px;
+}
+
+.teamCard p{
+  color:#d7f0ea !important;
+  font-size:18px;
+  line-height:1.5;
+  margin:0 0 28px;
+}
+
+.teamCard button{
+  width:100%;
+  height:66px;
+  border:none;
+  border-radius:999px;
+  background:#fff;
+  color:#00796b;
+  font-size:20px;
+  font-weight:900;
+  cursor:pointer;
+}
+
+/* ================= FOOTER ================= */
+
+.vetFooter{
+  background:#f4ece5;
+  border-radius:46px 46px 0 0;
+  padding:70px;
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1fr;
+  gap:55px;
+}
+
+.vetFooter h2,
+.vetFooter h3{
+  color:#bd3440;
+}
+
+.vetFooter p{
+  color:#5d4f4b;
+  line-height:1.6;
+}
+
+.socials{
+  display:flex;
+  gap:18px;
+  color:#00796d;
+}
+
+.newsletterBox{
+  background:#fff;
+  border-radius:36px;
+  padding:35px;
+}
+
+.newsletterBox input{
+  width:100%;
+  border:0;
+  background:#f0e8df;
+  padding:18px;
+  border-radius:30px;
+  margin:15px 0;
+}
+
+.newsletterBox button{
+  width:100%;
+  border:0;
+  background:#00796d;
+  color:#fff;
+  padding:18px;
+  border-radius:30px;
+  font-weight:900;
+  cursor:pointer;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1024px){
+
+  .vetPage{
+    padding:0 25px 50px;
+  }
+
+  .vetBooking,
+  .wellnessPlan,
+  .vetFooter{
+    grid-template-columns:1fr;
+  }
+
+  .expertGrid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:600px){
+
+  .vetPage{
+    padding:0 16px 40px;
+  }
+
+  .vetHero{
+    padding-top:40px;
+  }
+
+  .vetHero h1{
+    font-size:42px;
+  }
+
+  .vetHero p{
+    font-size:16px;
+  }
+
+  .sessionGrid,
+  .issueGrid,
+  .suggestGrid{
+    grid-template-columns:1fr;
+  }
+
+  .priceBar{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:20px;
+  }
+
+  .expertTop{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .expertTop button{
+    width:100%;
+  }
+
+  .expertGrid{
+    grid-template-columns:1fr;
+  }
+
+  .wellnessPlan{
+    padding:35px 20px;
+  }
+
+  .vetFooter{
+    padding:40px 25px;
+  }
+
+  .chooseCard,
+  .sessionCard{
+    padding:24px;
+  }
+}

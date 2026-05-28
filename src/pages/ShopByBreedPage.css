@@ -1,0 +1,548 @@
+.shopBreedPage{
+  background:#fbf3ed;
+  padding:0 70px 70px;
+  color:#1d1d1d;
+  overflow:hidden;
+}
+
+/* HERO */
+.breedHero{
+  text-align:center;
+  padding:70px 0 95px;
+}
+
+.breedHero h1{
+  max-width:1280px;
+  margin:0 auto 24px;
+  font-size:96px;
+  line-height:0.95;
+  font-weight:900;
+  letter-spacing:-4px;
+  text-align:center;
+  color:#111;
+}
+
+.breedHero h1 span{
+  color:#c73443;
+}
+
+.breedHero p{
+  max-width:760px;
+  margin:0 auto;
+  font-size:21px;
+  line-height:1.45;
+  color:#5e4f4b;
+}
+
+.breedTypeCards{
+  display:flex;
+  justify-content:center;
+  gap:28px;
+  margin-top:45px;
+}
+
+.breedTypeCard{
+  width:300px;
+  height:120px;
+  background:#fff;
+  border-radius:38px;
+  display:flex;
+  align-items:center;
+  gap:18px;
+  padding:0 28px;
+  box-shadow:0 3px 12px rgba(0,0,0,.04);
+}
+
+.breedTypeCard span{
+  width:66px;
+  height:66px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+}
+
+.breedTypeCard svg{
+  width:32px;
+  height:32px;
+}
+
+.dogCircle{
+  background:#ffdadd;
+  color:#bd3440;
+}
+
+.catCircle{
+  background:#64e0d2;
+  color:#006b64;
+}
+
+.breedTypeCard h3{
+  font-size:22px;
+  margin:0 0 4px;
+  font-weight:900;
+}
+
+.breedTypeCard p{
+  margin:0;
+  font-size:15px;
+  color:#5e4f4b;
+}
+
+/* TRENDING */
+.trendingSection{
+  margin-bottom:95px;
+}
+
+.trendingTop{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  margin-bottom:35px;
+}
+
+.trendingTop h2{
+  font-size:36px;
+  margin:0 0 4px;
+  font-weight:900;
+}
+
+.trendingTop p{
+  margin:0;
+  font-size:18px;
+  color:#5e4f4b;
+}
+
+.viewAll{
+  color:#bd3440;
+  font-size:19px;
+  font-weight:900;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.breedCards{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:35px;
+}
+
+.breedCard{
+  background:#fff;
+  border-radius:38px;
+  overflow:hidden;
+}
+
+.breedCard img{
+  width:100%;
+  height:380px;
+  object-fit:cover;
+  display:block;
+}
+
+.breedInfo{
+  padding:26px;
+}
+
+.breedInfo span{
+  color:#00776b;
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:2px;
+}
+
+.breedInfo h3{
+  font-size:26px;
+  margin:14px 0 10px;
+}
+
+.breedInfo p{
+  font-size:17px;
+  color:#5e4f4b;
+  line-height:1.45;
+  margin:0;
+}
+
+/* GOLDEN */
+.goldenSection{
+  background:#f4ece5;
+  border-radius:44px;
+  padding:70px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
+  margin-bottom:70px;
+}
+
+.goldenTags{
+  display:flex;
+  gap:10px;
+  margin-bottom:28px;
+}
+
+.goldenTags span{
+  background:#fff;
+  padding:8px 16px;
+  border-radius:18px;
+  font-size:13px;
+  font-weight:900;
+}
+
+.goldenTags span:last-child{
+  background:#ffdadd;
+  color:#bd3440;
+}
+
+.goldenLeft h1{
+  font-size:64px;
+  line-height:1.05;
+  margin:0 0 28px;
+  font-weight:900;
+}
+
+.goldenLeft p{
+  font-size:21px;
+  line-height:1.6;
+  color:#5e4f4b;
+  margin:0 0 38px;
+}
+
+.goldenBtns{
+  display:flex;
+  gap:18px;
+}
+
+.goldenBtns button{
+  border:0;
+  padding:20px 36px;
+  border-radius:35px;
+  font-size:18px;
+  font-weight:900;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.exploreBtn{
+  background:#bd3440;
+  color:#fff;
+}
+
+.careBtn{
+  background:#fff;
+  color:#1d1d1d;
+}
+
+.goldenRight{
+  position:relative;
+}
+
+.goldenRight img{
+  width:100%;
+  height:560px;
+  object-fit:cover;
+  border-radius:42px;
+}
+
+.ratingCard{
+  position:absolute;
+  left:-45px;
+  bottom:-45px;
+  background:#fff;
+  padding:22px 28px;
+  border-radius:26px;
+  width:220px;
+  box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.ratingCard h4{
+  margin:0 0 8px;
+  font-size:18px;
+}
+
+.ratingCard p{
+  margin:0;
+  color:#5e4f4b;
+}
+
+/* FOOD */
+.foodGrid{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:35px;
+  margin-bottom:35px;
+}
+
+.foodCard{
+  background:#fff;
+  border-radius:44px;
+  padding:40px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
+  align-items:center;
+}
+
+.foodLeft h2,
+.healthCard h2,
+.groomCard h2,
+.mindText h2{
+  font-size:36px;
+  margin:0 0 20px;
+}
+
+.foodLeft p,
+.healthCard p,
+.groomCard p,
+.mindText p{
+  font-size:18px;
+  line-height:1.5;
+  color:#5e4f4b;
+}
+
+.foodList div{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  font-size:18px;
+  font-weight:900;
+  margin:20px 0;
+}
+
+.foodList span{
+  width:48px;
+  height:48px;
+  background:#64e0d2;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+}
+
+.foodBtn{
+  border:0;
+  background:#00796d;
+  color:#fff;
+  padding:18px 30px;
+  border-radius:35px;
+  font-weight:900;
+  font-size:17px;
+}
+
+.foodImg img{
+  width:100%;
+  height:350px;
+  object-fit:cover;
+  border-radius:36px;
+}
+
+.healthCard{
+  background:#ffe568;
+  border-radius:44px;
+  padding:40px;
+}
+
+.vetTip{
+  background:#fff3ad;
+  border-radius:34px;
+  padding:24px;
+  margin-top:25px;
+}
+
+.vetTip h4{
+  margin:0 0 10px;
+}
+
+/* BOTTOM */
+.bottomGrid{
+  display:grid;
+  grid-template-columns:1fr 2fr;
+  gap:35px;
+  margin-bottom:95px;
+}
+
+.groomCard{
+  background:#ff646b;
+  border-radius:44px;
+  padding:40px;
+}
+
+.groomBtns{
+  display:flex;
+  gap:15px;
+  margin-top:28px;
+}
+
+.groomBtns button{
+  flex:1;
+  border:0;
+  background:rgba(255,255,255,.28);
+  border-radius:36px;
+  padding:22px;
+  font-weight:900;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:8px;
+}
+
+.mindCard{
+  background:#e8dfd6;
+  border-radius:44px;
+  padding:40px;
+  display:grid;
+  grid-template-columns:260px 1fr;
+  gap:35px;
+  align-items:center;
+}
+
+.mindCard img{
+  width:260px;
+  height:210px;
+  object-fit:cover;
+  border-radius:34px;
+}
+
+.mindText a{
+  color:#bd3440;
+  font-size:20px;
+  font-weight:900;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+/* FOOTER */
+.shopFooter{
+  background:#f4ece5;
+  border-radius:44px 44px 0 0;
+  padding:70px 40px 35px;
+}
+
+.footerGrid{
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1fr;
+  gap:50px;
+}
+
+.footerGrid h2,
+.footerGrid h3{
+  color:#bd3440;
+}
+
+.footerGrid p{
+  color:#5e4f4b;
+  line-height:1.6;
+}
+
+.newsletter{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.newsletter input{
+  border:0;
+  border-radius:30px;
+  padding:16px 20px;
+  outline:none;
+}
+
+.newsletter button{
+  width:45px;
+  height:45px;
+  border:0;
+  border-radius:50%;
+  background:#bd3440;
+  color:#fff;
+}
+
+.copyText{
+  text-align:center;
+  margin-top:50px;
+  color:#8a7c76;
+}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  .shopBreedPage{
+    padding:0 25px 50px;
+  }
+
+  .breedHero h1{
+    font-size:56px;
+  }
+
+  .breedCards{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .goldenSection,
+  .foodGrid,
+  .bottomGrid{
+    grid-template-columns:1fr;
+  }
+
+  .footerGrid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .ratingCard{
+    left:20px;
+    bottom:20px;
+  }
+}
+
+@media(max-width:600px){
+  .shopBreedPage{
+    padding:0 16px 40px;
+  }
+
+  .breedHero{
+    padding:50px 0 60px;
+  }
+
+  .breedHero h1{
+    font-size:42px;
+    letter-spacing:-1px;
+  }
+
+  .breedHero p{
+    font-size:16px;
+  }
+
+  .breedTypeCards{
+    flex-direction:column;
+  }
+
+  .breedTypeCard{
+    width:100%;
+  }
+
+  .breedCards{
+    grid-template-columns:1fr;
+  }
+
+  .foodCard,
+  .mindCard{
+    grid-template-columns:1fr;
+  }
+
+  .goldenSection{
+    padding:30px;
+  }
+
+  .goldenLeft h1{
+    font-size:42px;
+  }
+
+  .goldenBtns,
+  .groomBtns{
+    flex-direction:column;
+  }
+
+  .footerGrid{
+    grid-template-columns:1fr;
+  }
+}
